@@ -7,6 +7,13 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.13"
+[tool.poetry.dependencies]
+python = "^3.18"
+[tool.poetry.dependencies]
+python = "^3.19"
+[tool.poetry.dependencies]
+python = "^3.14"
+
 
 
 [build-system]
