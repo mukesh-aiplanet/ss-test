@@ -20,6 +20,9 @@ def create_app() -> FastAPI:
     app = FastAPI(title=settings.app_name, debug=settings.debug, lifespan=lifespan)
     app.include_router(auth_router)
     app.include_router(posts_router)
+    app.include_router(main_router)
+    app.include_router(app_router)
+
 
     @app.get("/health", tags=["system"])
     def health() -> dict:
